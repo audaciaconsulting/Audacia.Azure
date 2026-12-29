@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.0.4 - 2026-12-29
+
+### Changed
+- Microsoft.Extensions.Logging.Abstractions dependency updated to version 10.0.16.
+- Microsoft.Extensions.Options dependency updated to version 10.0.16.
+- Microsoft.Extensions.Logging dependency updated to version 10.0.16.
+- Microsoft.NET.Test.Sdk dependency updated to version 18.13.0.
+- Azure.Storage.Blobs dependency updated to version 12.30.2.
+- Azure.Storage.Queues dependency updated to version 12.28.2.
+
 ## 2.0.3 - 2026-11-23
 
 ### Changed
